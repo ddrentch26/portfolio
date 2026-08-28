@@ -62,6 +62,12 @@
   <section class="project-gallery">
     <div class="wrap">
 
+      <div class="gallery-section-header">
+        <span class="label">01</span>
+        <h3>Low-Fidelity Wireframes</h3>
+        <p>Before touching color or type, I worked out where everything should live — what Lucy sees first, what stays secondary, and how the "why is this happening" flow fits naturally into her first moment of anxiety.</p>
+      </div>
+
       <div class="shot-row">
         <div class="shot placeholder">
           <img src="images/project-3.jpg" alt="Investing Portfolio Comprehension App — home page low-fidelity wireframe" onerror="this.parentElement.classList.add('is-empty')">
@@ -75,6 +81,12 @@
             <li>Holdings show all-time performance instead of daily change, to give investors a bigger-picture view.</li>
           </ul>
         </div>
+      </div>
+
+      <div class="gallery-section-header">
+        <span class="label">02</span>
+        <h3>High-Fidelity Design</h3>
+        <p>With structure and hierarchy settled in low-fi, I moved into real visual design — color, typography, and shape language — all working toward one goal: a calm, trustworthy interface that explains without ever feeling alarming.</p>
       </div>
 
       <div class="shot-row">
@@ -105,8 +117,183 @@
         </div>
       </div>
 
-      <p class="gallery-more">More to come...</p>
+      <div class="gallery-section-header">
+        <span class="label">03</span>
+        <h3>Exploring Variations with Figma AI</h3>
+        <p>Before moving to prototyping, I ran my finished hi-fi screens through Figma AI to see how it would reinterpret my own designs. I didn't adopt its output directly — I reviewed each change, decided which ones genuinely improved the UX rather than just the look, and re-implemented the ones I agreed with myself.</p>
+      </div>
 
+      <div class="shot-row">
+        <div class="shot placeholder">
+          <img src="images/project-3-4.jpg" alt="Investing Portfolio Comprehension App — Figma AI-generated wireframe redesign" onerror="this.parentElement.classList.add('is-empty')">
+          <span class="placeholder-label">Add images/project-3-4.jpg</span>
+        </div>
+        <div class="shot-notes">
+          <span class="note-label">Design Note</span>
+          <p>After fully developing my high-fidelity wireframes, I fed them into Figma AI to see how it would design them and what changes it would bring to what I'd already built manually. Here's what the AI came up with.</p>
+        </div>
+      </div>
+
+      <div class="shot-row">
+        <div class="shot-stack">
+          <div class="shot placeholder">
+            <img src="images/project-3-5.jpg" alt="Investing Portfolio Comprehension App — refined UI after Figma AI exploration (1)" onerror="this.parentElement.classList.add('is-empty')">
+            <span class="placeholder-label">Add images/project-3-5.jpg</span>
+          </div>
+          <div class="shot placeholder">
+            <img src="images/project-3-6.jpg" alt="Investing Portfolio Comprehension App — refined UI after Figma AI exploration (2)" onerror="this.parentElement.classList.add('is-empty')">
+            <span class="placeholder-label">Add images/project-3-6.jpg</span>
+          </div>
+        </div>
+        <div class="shot-notes">
+          <span class="note-label">Design Note</span>
+          <p>Taking some inspiration from the AI's wireframes, I liked how clean and minimalistic those screens felt, so I folded parts of that into my own designs:</p>
+          <ul class="note-list">
+            <li>Switched the time range toggle to a filled pill style for the active selection instead of plain underlined text, for clearer at-a-glance state.</li>
+            <li>Moved section titles above their content instead of inside a shaded header bar, and split holdings and news into individual cards instead of one shared box, for lighter grouping and easier scanning.</li>
+            <li>Moved donut chart percentages out of the ring into labeled chips below it, since cramming text into thin chart segments hurt legibility.</li>
+            <li>Switched the back button to a standard "&lt;" icon and renamed "See your holdings" to "See all holdings" to avoid repeating the home screen's wording.</li>
+            <li>Tested grey suggested-question chips but reverted to blue, since grey lost the app's established "this is tappable" signal, and redesigned the nav menu as a white modal card with an X close button so it reads clearly as an overlay.</li>
+            <li>Kept "Your News" separate from "Market News" despite an initial redundancy concern, since one surfaces holding-specific context and the other general market context.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="gallery-section-header">
+        <span class="label">04</span>
+        <h3>Prototype</h3>
+        <p>With the high-fidelity screens finished, I connected all four core pages in Figma's Prototype tool, turning static designs into a clickable, testable flow ready for real users to navigate.</p>
+      </div>
+
+      <div class="shot-row">
+        <div class="shot placeholder">
+          <img src="images/project-3-7.jpg" alt="Investing Portfolio Comprehension App — Figma prototype user flow" onerror="this.parentElement.classList.add('is-empty')">
+          <span class="placeholder-label">Add images/project-3-7.jpg</span>
+        </div>
+        <div class="shot-notes">
+          <span class="note-label">Design Note</span>
+          <p>After reviewing variations Figma AI generated from my own hi-fi screens and selectively re-implementing the changes I agreed with, I mapped out the full user flow in a Figma prototype so I could start building toward a testable product.</p>
+        </div>
+      </div>
+
+      <div class="gallery-section-header">
+        <span class="label">05</span>
+        <h3>Usability Testing</h3>
+        <p>I put the clickable prototype in front of real users and watched how they actually moved through it — not just what they said, but where they hesitated or reached for something that wasn't there. A few of their observations led directly to changes; one I deliberately didn't act on, and I explain why below.</p>
+      </div>
+
+      <div class="shot-row compare-row">
+        <div class="shot-compare">
+          <div class="shot-item">
+            <div class="shot placeholder">
+              <img src="images/project-3-8-before.jpg" alt="Investing Portfolio Comprehension App — typography before" onerror="this.parentElement.classList.add('is-empty')">
+              <span class="placeholder-label">Add images/project-3-8-before.jpg</span>
+            </div>
+            <span class="shot-caption">Before</span>
+          </div>
+          <div class="shot-item">
+            <div class="shot placeholder">
+              <img src="images/project-3-8-after.jpg" alt="Investing Portfolio Comprehension App — typography after" onerror="this.parentElement.classList.add('is-empty')">
+              <span class="placeholder-label">Add images/project-3-8-after.jpg</span>
+            </div>
+            <span class="shot-caption">After</span>
+          </div>
+        </div>
+        <div class="shot-notes">
+          <span class="note-label">Design Note</span>
+          <ul class="note-list">
+            <li>A tester felt SF Pro Rounded read as too playful for a finance app, not sleek or professional enough.</li>
+            <li>Switched to Manrope — it keeps some softness in the letterforms, avoiding a cold, clinical feel, while reading as more composed and better suited to an app people trust with real money.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="shot-row compare-row">
+        <div class="shot-compare">
+          <div class="shot-item">
+            <div class="shot placeholder">
+              <img src="images/project-3-9-before.jpg" alt="Investing Portfolio Comprehension App — news icon caption before" onerror="this.parentElement.classList.add('is-empty')">
+              <span class="placeholder-label">Add images/project-3-9-before.jpg</span>
+            </div>
+            <span class="shot-caption">Before</span>
+          </div>
+          <div class="shot-item">
+            <div class="shot placeholder">
+              <img src="images/project-3-9-after.jpg" alt="Investing Portfolio Comprehension App — news icon caption after" onerror="this.parentElement.classList.add('is-empty')">
+              <span class="placeholder-label">Add images/project-3-9-after.jpg</span>
+            </div>
+            <span class="shot-caption">After</span>
+          </div>
+        </div>
+        <div class="shot-notes">
+          <span class="note-label">Design Note</span>
+          <ul class="note-list">
+            <li>A tester noted the instructional text next to the info icon wasn't necessary — the icon alone was clear enough on its own.</li>
+            <li>Removed the "Click icon for more news" caption, trusting the icon to do its job and reducing visual clutter.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="shot-row compare-row">
+        <div class="shot-compare">
+          <div class="shot-item">
+            <div class="shot placeholder">
+              <img src="images/project-3-10-before.jpg" alt="Investing Portfolio Comprehension App — balance hierarchy before" onerror="this.parentElement.classList.add('is-empty')">
+              <span class="placeholder-label">Add images/project-3-10-before.jpg</span>
+            </div>
+            <span class="shot-caption">Before</span>
+          </div>
+          <div class="shot-item">
+            <div class="shot placeholder">
+              <img src="images/project-3-10-after.jpg" alt="Investing Portfolio Comprehension App — balance hierarchy after" onerror="this.parentElement.classList.add('is-empty')">
+              <span class="placeholder-label">Add images/project-3-10-after.jpg</span>
+            </div>
+            <span class="shot-caption">After</span>
+          </div>
+        </div>
+        <div class="shot-notes">
+          <span class="note-label">Design Note</span>
+          <ul class="note-list">
+            <li>A tester pointed out the portfolio balance should be the most visually dominant element on the screen, since it's the most important number to the user.</li>
+            <li>Increased its size and weight — this also confirmed a hierarchy instinct I'd flagged for myself earlier in the process.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="shot-row">
+        <div class="shot placeholder">
+          <img src="images/project-3-11.jpg" alt="Investing Portfolio Comprehension App — Holdings page color review" onerror="this.parentElement.classList.add('is-empty')">
+          <span class="placeholder-label">Add images/project-3-11.jpg</span>
+        </div>
+        <div class="shot-notes">
+          <span class="note-label">Design Note</span>
+          <ul class="note-list">
+            <li>A tester felt the Holdings page had too much color.</li>
+            <li>I chose not to change it — as shown above, every color ties directly to a specific holding across the chart, labels, and list. The density reflects real information, not decoration.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="project-reflection">
+    <div class="wrap">
+      <div class="gallery-section-header">
+        <span class="label">06</span>
+        <h3>Reflection</h3>
+        <p>A closing, honest look at what worked, what was hard, and what I'd change next time — including a piece of advice I only partly agreed with.</p>
+      </div>
+      <div class="reflection-panel">
+        <p>This being my first full UI/UX project from start to finish, I am very happy with the way things went. I was able to leverage prior Figma knowledge and skills to utilize the application to its fullest capacity while delivering a product I am happy with. As a new investor myself, taking inspiration from Blossom and Wealthsimple, two applications I currently use, made this process a lot easier since I knew what worked for me and what a lot of new investors like using. The easiest and most enjoyable part of this project was the creation of the low/high fidelity wireframes — this is really where the creativity and design part came into play. Taking what I want and see in my head and laying it out to construct four pages was very enjoyable and was a very big and important part of this project, because at the end of the day all the research isn't what really matters to the users, it's the end product and how they feel about it.</p>
+        <p>That said, before finalizing my product, I had done some usability testing with new users to see what they thought of this digital product. Their input helped guide me into creating something that would be more suitable to a larger population of new users. It also helped me rethink some design decisions, and consider that maybe their ideas were better than mine.</p>
+        <p>The hardest part for me was probably the research — finding all the negative UX comments, since a lot of the negative comments were always about the user interface and how those apps haven't integrated certain things. Another obstacle was knowing when to trust my judgment and when to change things based on users' feedback; designers won't always change their application just because their first users don't necessarily like it. At the end of the day, I know what my application needs to convey and how it's supposed to be shown. For example, one user's feedback was that the Holdings page had too many colours and that maybe there was too much going on, when in fact the only colours were the colours of the holdings (VOO burgundy, QQQM blue, and AMZN black) — but all of these colours were needed to show the user what part of the graph is which holding, which in my opinion helps the user understand it quite clearly.</p>
+        <p>Additionally, I would say picking the colour scheme — specifically the red and the green for gains and losses — took real effort. I wanted those two colours to convey specific messages, and I think I was able to choose the appropriate colours for them, but it took a lot of trial and error to get there.</p>
+        <p>As for what I'd do differently next time: I was advised by an industry SVP that building a detailed persona can create unnecessary constraints on a design, and that a broader population of users, rather than one named individual, might make for a more flexible product. I think there's truth to that, especially for someone with years of experience and existing user data to draw from. But for this project specifically, building Lucy from real research — the Wealthsimple reviews, the investor forum threads, the academic findings about performance literacy — is what made my research usable at all. Without a concrete person to design toward, I think I would have made vaguer, less defensible decisions. Next time, I'd probably keep a persona, but make it leaner: fewer invented details, more direct citations tying each trait back to a specific piece of research, so it stays a tool for decision-making rather than a creative writing exercise.</p>
+        <p>I would also make my low-fidelity wireframes as low-fidelity as possible next time — just boxes, so I can get a general idea of what goes where — and save the real design decisions for the high-fidelity phase, where I can take more time playing with those choices properly.</p>
+        <p>The biggest thing I wanted to do for next time was create a tiered app: one interface for beginner investors, one for experienced investors, and one for professional traders — adding more components and more complex graphs at every higher tier.</p>
+        <p>Overall, I am happy with the way this project turned out. It was a great learning experience in how the UI/UX design process works when creating digital products, and I learned how to go about things next time — where I can spend less time and where I can take more, since some steps aren't as important as I thought, while others matter more than I expected going in.</p>
+      </div>
     </div>
   </section>
 
@@ -123,7 +310,7 @@
   </div>
 </footer>
 
-<div class="lightbox" id="lightbox">
+<div class="lightbox" id="lightbox"> 
   <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
   <img id="lightboxImg" src="" alt="">
 </div>
