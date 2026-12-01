@@ -153,7 +153,7 @@
 
       <ul class="hmw-list">
         <li><strong>Language.</strong> Plain JavaScript throughout — Node.js on the server, no frameworks or outside libraries in the browser.</li>
-        <li><strong>Data.</strong> The Odds API for live prices across 30+ sportsbooks (needs a key, costs credits) and ESPN's free public scoreboard API for team records.</li>
+        <li><strong>Data.</strong> The Odds API for live prices across 40+ sportsbooks (needs a key, costs credits) and ESPN's free public scoreboard API for team records.</li>
         <li><strong>My own API.</strong> Three endpoints the page calls directly: <code>GET /api/config</code> for settings, <code>GET /api/board</code> for odds, picks, and parlays, and <code>POST /api/rate</code> to grade a pick.</li>
         <li><strong>Hosting.</strong> Vercel runs the API as serverless functions and serves the page as static files; it also runs locally with <code>npm start</code>.</li>
         <li><strong>Security.</strong> The API key and an optional login password (<code>APP_PASSWORD</code>) live only in environment variables, never in the code.</li>
@@ -174,7 +174,7 @@
       <div class="reflection-panel">
         <p>LineShop started as a way to stop manually flipping between FanDuel and DraftKings every time I wanted to check whether a line was actually worth taking. Turning that gut-feel comparison into a real number — how much more a sportsbook is paying versus what the bet is worth, after stripping out the vig — was the part I cared most about getting right, more than the interface sitting on top of it.</p>
         <p>I was deliberate about the app being honest about its own limits rather than overselling any single pick. An edge only pays off over many bets, not one; a suspiciously large edge is flagged as a likely stale line instead of hyped as a lock; and parlays above roughly a 35% hit rate are rarely marked as good value, even though they'd be the most tempting ones to bet. Building those caveats into the grading itself, instead of leaving them as a disclaimer at the bottom of the page, was more important to me than making the app look more confident than the math actually is.</p>
-        <p>What's done: live odds pulled from 30+ sportsbooks, pick grading, parlay suggestions, a dark green/red/blue interface, Ontario-specific defaults (FanDuel and DraftKings, NBA/NFL/NHL), and a Vercel deployment behind a password so I can check it from my phone.</p>
+        <p>What's done: live odds pulled from 40+ sportsbooks, pick grading, parlay suggestions, a dark green/red/blue interface, Ontario-specific defaults (FanDuel and DraftKings, NBA/NFL/NHL), and a Vercel deployment behind a password so I can check it from my phone.</p>
         <p>What's next: NBA player props (points, rebounds, assists, PRA) with hit-rate stats — realistically gated behind The Odds API's paid plan, about $30/month; tracking my actual bet history and record over time; and alerts when a new value bet appears instead of needing to check the app myself.</p>
       </div>
     </div>
