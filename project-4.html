@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LineShop — Danail Drentchev</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="index.html" class="logo">Danail Drentchev</a>
+    <nav class="nav">
+      <a href="index.html#work">Work</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#resume">Resume</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="project-page-header">
+    <div class="wrap">
+      <a href="index.html#work" class="back-link">&larr; Back to portfolio</a>
+      <h1 class="project-title">LineShop</h1>
+      <p class="project-intro">A personal sports betting web app that compares odds across sportsbooks to find bets paying more than they're really worth — with graded picks, parlay suggestions, and an odds board, built for Ontario bettors on FanDuel and DraftKings across the NBA, NFL, and NHL.</p>
+
+      <div class="project-meta">
+        <div class="meta-item">
+          <div class="label">Role</div>
+          <div class="value">Solo Developer</div>
+        </div>
+        <div class="meta-item">
+          <div class="label">Tools</div>
+          <div class="value">JavaScript · Node.js · Vercel · The Odds API · ESPN API</div>
+        </div>
+        <div class="meta-item">
+          <div class="label">Status</div>
+          <div class="value">Live on Vercel (Password Protected)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="project-body">
+    <div class="wrap">
+      <p>LineShop pulls real-time prices from 30+ sportsbooks through The Odds API, strips out each book's built-in margin, and compares what FanDuel or DraftKings is actually paying against that fair price. When the payout is higher than the bet is worth, it surfaces the bet, grades it, and explains why — so I can check it from my phone without opening a spreadsheet.</p>
+      <p>It's organized into five tabs: <strong>Best Picks</strong> surfaces today's highest-value bets with a letter grade (A+ to F), the reasoning behind it, and a suggested stake; <strong>Odds Board</strong> lines up every sportsbook's price for moneylines, spreads, and totals side by side, with the best price highlighted; <strong>My Picks</strong> lets me log a bet I'm considering and get it graded against the market, with a warning if another book pays more; <strong>Parlays</strong> suggests 2–4 leg combinations, one leg per game, split into "most likely to hit" and "best value"; and <strong>Settings</strong> holds my sportsbooks, sports, bankroll, and stake sizing.</p>
+      <div class="project-links">
+        <a href="https://github.com/ddrentch26/lineshop" target="_blank" rel="noopener" class="btn btn-primary">View Code on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="project-gallery">
+    <div class="wrap">
+
+      <div class="gallery-section-header">
+        <span class="label">01</span>
+        <h3>How It Decides What's Good Value</h3>
+        <p>The core of LineShop isn't a UI decision, it's a betting model. Every pick runs through the same four checks before it's shown as a value bet.</p>
+      </div>
+
+      <ul class="hmw-list">
+        <li><strong>Fair price.</strong> Removes each sportsbook's built-in margin and averages all of them, weighting sharp books like Pinnacle more heavily than soft retail books.</li>
+        <li><strong>Edge.</strong> Compares the best price at my books (FanDuel, DraftKings) to that fair price. A positive edge means the sportsbook is paying more than the bet is actually worth.</li>
+        <li><strong>Stats check.</strong> A second opinion pulled from team records — overall, home, and away — nudges the grade slightly in either direction.</li>
+        <li><strong>Stake.</strong> Quarter-Kelly sizing based on my bankroll, so a bigger edge gets a bigger (but still conservative) suggested stake.</li>
+      </ul>
+
+      <div class="gallery-section-header">
+        <span class="label">02</span>
+        <h3>Best Picks</h3>
+        <p>The home tab: today's bets where FanDuel or DraftKings is paying more than fair value, ranked and graded.</p>
+      </div>
+
+      <div class="shot-row">
+        <div class="shot placeholder">
+          <img src="images/project-4.jpg" alt="LineShop — Best Picks tab showing graded value bets" onerror="this.parentElement.classList.add('is-empty')">
+          <span class="placeholder-label">Add images/project-4.jpg (Best Picks tab)</span>
+        </div>
+        <div class="shot-notes">
+          <span class="note-label">Design Note</span>
+          <ul class="note-list">
+            <li>Each pick shows a letter grade (A+ to F), the sportsbook paying the best price, and a plain-language reason — not just a number, so I can sanity-check the model's call.</li>
+            <li>Suspiciously large edges are flagged as likely stale lines rather than presented as a sure thing, since a huge mispriced line is far more often a data lag than free money.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="gallery-section-header">
+        <span class="label">03</span>
+        <h3>Odds Board</h3>
+        <p>Every sportsbook's price for a game, side by side, so I can see at a glance who's actually offering the best number.</p>
+      </div>
+
+      <div class="shot-row">
+        <div class="shot placeholder">
+          <img src="images/project-4-2.jpg" alt="LineShop — Odds Board comparing sportsbook prices" onerror="this.parentElement.classList.add('is-empty')">
+          <span class="placeholder-label">Add images/project-4-2.jpg (Odds Board tab)</span>
+        </div>
+        <div class="shot-notes">
+          <span class="note-label">Design Note</span>
+          <p>Covers moneylines, spreads, and totals across all tracked books in one table, with the best available price highlighted so comparing FanDuel and DraftKings against the rest of the market takes one glance instead of five open tabs.</p>
+        </div>
+      </div>
+
+      <div class="gallery-section-header">
+        <span class="label">04</span>
+        <h3>My Picks</h3>
+        <p>Where I log bets I'm actually considering and get them checked against the market before placing them.</p>
+      </div>
+
+      <div class="shot-row">
+        <div class="shot placeholder">
+          <img src="images/project-4-3.jpg" alt="LineShop — My Picks tab for logging and grading personal bets" onerror="this.parentElement.classList.add('is-empty')">
+          <span class="placeholder-label">Add images/project-4-3.jpg (My Picks tab)</span>
+        </div>
+        <div class="shot-notes">
+          <span class="note-label">Design Note</span>
+          <p>I enter the odds I was actually offered, and the app grades the bet the same way it grades its own picks. If another book is paying more for the same bet, it flags that directly, so I never place a bet without first checking whether I'm leaving value on the table.</p>
+        </div>
+      </div>
+
+      <div class="gallery-section-header">
+        <span class="label">05</span>
+        <h3>Parlays</h3>
+        <p>Suggested multi-leg parlays, built from the same value model rather than just stacking favorites.</p>
+      </div>
+
+      <div class="shot-row">
+        <div class="shot placeholder">
+          <img src="images/project-4-4.jpg" alt="LineShop — Parlays tab with suggested multi-leg combinations" onerror="this.parentElement.classList.add('is-empty')">
+          <span class="placeholder-label">Add images/project-4-4.jpg (Parlays tab)</span>
+        </div>
+        <div class="shot-notes">
+          <span class="note-label">Design Note</span>
+          <ul class="note-list">
+            <li>Suggests 2–4 leg parlays with one leg per game, split into "most likely to hit" and "best value," since those two goals usually pull in different directions.</li>
+            <li>Parlays that hit more than roughly 35% of the time are rarely flagged as good value — a deliberate honesty check, since a parlay that feels safe is often still a bad price.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="gallery-section-header">
+        <span class="label">06</span>
+        <h3>Under the Hood</h3>
+        <p>No frameworks, just JavaScript — a deliberate choice to keep a side project simple to run, deploy, and reason about.</p>
+      </div>
+
+      <ul class="hmw-list">
+        <li><strong>Language.</strong> Plain JavaScript throughout — Node.js on the server, no frameworks or outside libraries in the browser.</li>
+        <li><strong>Data.</strong> The Odds API for live prices across 30+ sportsbooks (needs a key, costs credits) and ESPN's free public scoreboard API for team records.</li>
+        <li><strong>My own API.</strong> Three endpoints the page calls directly: <code>GET /api/config</code> for settings, <code>GET /api/board</code> for odds, picks, and parlays, and <code>POST /api/rate</code> to grade a pick.</li>
+        <li><strong>Hosting.</strong> Vercel runs the API as serverless functions and serves the page as static files; it also runs locally with <code>npm start</code>.</li>
+        <li><strong>Security.</strong> The API key and an optional login password (<code>APP_PASSWORD</code>) live only in environment variables, never in the code.</li>
+        <li><strong>Cost control.</strong> Odds are cached for 10 minutes so reloading the page doesn't burn API credits, and remaining credits are shown at the top of the page.</li>
+        <li><strong>Tests.</strong> 14 automated tests cover the odds math, grading, parlays, and the data parsers.</li>
+      </ul>
+
+    </div>
+  </section>
+
+  <section class="project-reflection">
+    <div class="wrap">
+      <div class="gallery-section-header">
+        <span class="label">07</span>
+        <h3>Where It Stands</h3>
+        <p>What's shipped, what I deliberately left out, and what's next.</p>
+      </div>
+      <div class="reflection-panel">
+        <p>LineShop started as a way to stop manually flipping between FanDuel and DraftKings every time I wanted to check whether a line was actually worth taking. Turning that gut-feel comparison into a real number — how much more a sportsbook is paying versus what the bet is worth, after stripping out the vig — was the part I cared most about getting right, more than the interface sitting on top of it.</p>
+        <p>I was deliberate about the app being honest about its own limits rather than overselling any single pick. An edge only pays off over many bets, not one; a suspiciously large edge is flagged as a likely stale line instead of hyped as a lock; and parlays above roughly a 35% hit rate are rarely marked as good value, even though they'd be the most tempting ones to bet. Building those caveats into the grading itself, instead of leaving them as a disclaimer at the bottom of the page, was more important to me than making the app look more confident than the math actually is.</p>
+        <p>What's done: live odds pulled from 30+ sportsbooks, pick grading, parlay suggestions, a dark green/red/blue interface, Ontario-specific defaults (FanDuel and DraftKings, NBA/NFL/NHL), and a Vercel deployment behind a password so I can check it from my phone.</p>
+        <p>What's next: NBA player props (points, rebounds, assists, PRA) with hit-rate stats — realistically gated behind The Odds API's paid plan, about $30/month; tracking my actual bet history and record over time; and alerts when a new value bet appears instead of needing to check the app myself.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap project-footer-nav">
+    <a href="project-3.html" class="back-link">&larr; Investing Portfolio App</a>
+    <a href="index.html#work" class="back-link">All work &rarr;</a>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; <span id="year"></span> Danail Drentchev. All rights reserved.</p>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+  <img id="lightboxImg" src="" alt="">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
